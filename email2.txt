@@ -1,0 +1,9 @@
+Subject: Meeting Reminder — Project Update at 2:00 PM
+
+Body:
+Hi Team,
+
+This is a quick reminder about our project update meeting scheduled for 2:00 PM today in the main conference room. We’ll be reviewing the progress on the new feature rollout and discussing next week’s deliverables.
+
+Please make sure to bring your laptops and any notes from the last sprint. If you can’t attend in person, you can join via the internal Teams link below:
+Teams Meeting Link

@@ -1,0 +1,16 @@
+Subject: ⚠️ Urgent Action Required: Your Account Has Been Suspended
+Hello Valued Customer,
+
+We detected some unusual activity on your account on [Generic Company Name]. For your security, we have temporarily suspended access to prevent unauthorized transactions or data breaches.
+
+To restore full access immediately, you must verify your account details within the next 24 hours. Failure to do so will result in the permanent closure of your account.
+
+Please click the secure link below to proceed with the verification process:
+
+[Link Placeholder: DO NOT CLICK - This is a fake link for demonstration purposes only] http://secure-login.verification.net/update-details/accountID12345
+
+We apologize for any inconvenience this may cause and thank you for your prompt attention to this urgent matter.
+
+Sincerely,
+
+The [Generic Company Name] Security Team Reference ID: SC-987654321

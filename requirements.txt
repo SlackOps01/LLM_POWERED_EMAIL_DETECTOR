@@ -1,0 +1,10 @@
+fastapi[all]
+langchain
+langchain-openai
+openai
+uvicorn
+sqlalchemy
+bcrypt==4.3.0
+passlib[bcrypt]
+python-jose[cryptography]
+pymysql
